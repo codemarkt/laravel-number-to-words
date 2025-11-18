@@ -1,0 +1,63 @@
+{
+    "name": "codemarkt/laravel-number-to-words",
+    "description": "Multi-language and multi-currency number to words converter for Laravel",
+    "keywords": [
+        "laravel",
+        "number-to-words",
+        "currency",
+        "converter",
+        "multi-language",
+        "pluralization",
+        "turkish",
+        "english"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "CodeMarkt",
+            "email": "info@codemarkt.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/codemarkt/laravel-number-to-words/issues",
+        "source": "https://github.com/codemarkt/laravel-number-to-words"
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/translation": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "CodeMarkt\\NumberToWords\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "CodeMarkt\\NumberToWords\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "CodeMarkt\\NumberToWords\\NumberToWordsServiceProvider"
+            ],
+            "aliases": {
+                "NumberToWords": "CodeMarkt\\NumberToWords\\Facades\\NumberToWords"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
